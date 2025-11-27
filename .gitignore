@@ -1,0 +1,14 @@
+# Ignore python virtual env
+env/
+
+# Ignore ALL React frontend files
+react-frontend/
+
+# Ignore common folders
+__pycache__/
+node_modules/
+*.pyc
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
